@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --bg1: #060b19;
+  --bg2: #0f172a;
+  --light-color: rgba(120,160,255,0.15);
+  --accent: #e2e8f0;
+  
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg1);
+  color: var(--accent);
+  font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  touch-action: none;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ambient-gradient {
+  background: radial-gradient(circle at 50% 50%, var(--bg2) 0%, var(--bg1) 100%);
+  transition: background 2s ease-in-out;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.font-romantic {
+  font-family: 'Aref Ruqaa', serif;
+}
+
+.text-gradient-magical {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0px 0px 8px rgba(255, 154, 158, 0.4));
+}
